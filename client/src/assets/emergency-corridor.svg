@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" role="img" aria-label="Ambulance green corridor in a smart city">
+  <defs>
+    <linearGradient id="sky" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#0f172a"/>
+      <stop offset="0.48" stop-color="#082f49"/>
+      <stop offset="1" stop-color="#111827"/>
+    </linearGradient>
+    <linearGradient id="road" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0" stop-color="#020617"/>
+      <stop offset="0.5" stop-color="#111827"/>
+      <stop offset="1" stop-color="#020617"/>
+    </linearGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="8" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <rect width="1200" height="720" fill="url(#sky)"/>
+  <g opacity="0.55">
+    <rect x="74" y="152" width="88" height="240" rx="8" fill="#1e293b"/>
+    <rect x="196" y="94" width="124" height="298" rx="10" fill="#164e63"/>
+    <rect x="354" y="136" width="98" height="256" rx="8" fill="#1e293b"/>
+    <rect x="812" y="88" width="136" height="304" rx="12" fill="#1e293b"/>
+    <rect x="988" y="138" width="112" height="254" rx="10" fill="#164e63"/>
+  </g>
+  <path d="M0 720 L420 388 H780 L1200 720 Z" fill="url(#road)"/>
+  <path d="M600 392 L600 720" stroke="#22d3ee" stroke-width="12" stroke-dasharray="42 34" opacity="0.8"/>
+  <path d="M420 392 C510 448 690 448 780 392" stroke="#34d399" stroke-width="16" fill="none" filter="url(#glow)"/>
+  <path d="M168 564 C348 474 852 474 1032 564" stroke="#38bdf8" stroke-width="5" fill="none" opacity="0.65"/>
+  <g transform="translate(482 428)">
+    <rect x="0" y="62" width="236" height="84" rx="20" fill="#f8fafc"/>
+    <rect x="34" y="26" width="110" height="64" rx="16" fill="#f8fafc"/>
+    <rect x="152" y="44" width="52" height="46" rx="8" fill="#bae6fd"/>
+    <rect x="48" y="42" width="62" height="34" rx="6" fill="#7dd3fc"/>
+    <path d="M118 82 h42" stroke="#ef4444" stroke-width="16" stroke-linecap="round"/>
+    <path d="M139 61 v42" stroke="#ef4444" stroke-width="16" stroke-linecap="round"/>
+    <circle cx="54" cy="151" r="24" fill="#020617"/>
+    <circle cx="184" cy="151" r="24" fill="#020617"/>
+    <circle cx="54" cy="151" r="10" fill="#94a3b8"/>
+    <circle cx="184" cy="151" r="10" fill="#94a3b8"/>
+    <rect x="104" y="8" width="36" height="18" rx="9" fill="#ef4444" filter="url(#glow)"/>
+  </g>
+  <g fill="#22d3ee" opacity="0.75">
+    <circle cx="230" cy="248" r="5"/>
+    <circle cx="274" cy="248" r="5"/>
+    <circle cx="318" cy="248" r="5"/>
+    <circle cx="862" cy="206" r="5"/>
+    <circle cx="906" cy="206" r="5"/>
+    <circle cx="950" cy="206" r="5"/>
+  </g>
+</svg>
